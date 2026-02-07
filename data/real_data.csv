@@ -1,0 +1,11 @@
+age,income,education,loan_approved
+25,30000,Bachelors,0
+30,50000,Masters,1
+35,70000,PhD,1
+28,45000,Bachelors,0
+40,90000,Masters,1
+45,110000,PhD,1
+50,120000,Masters,1
+23,28000,Bachelors,0
+38,75000,Masters,1
+32,60000,Bachelors,1
